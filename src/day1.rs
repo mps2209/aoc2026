@@ -9,7 +9,7 @@ pub fn count_cga(contents: &str) -> i32 {
         *count += 1;
     }
     for (key,value) in scores{
-        if value>top1.1{
+        if value<top1.1{
             top1=(key,value)
         }else if value>top2.1 {
             top2=(key,value)
@@ -24,6 +24,6 @@ pub fn count_cga(contents: &str) -> i32 {
     );
     result
 }
-fn getint(content:&str)->i32{
+pub fn getint(content:&str)->i32{
     content.parse::<i32>().unwrap()
 }
