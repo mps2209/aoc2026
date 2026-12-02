@@ -6,7 +6,6 @@ pub fn day2p2(file_path: &str) {
 
     for line in program.lines() {
         let mut distance = 0;
-        let mut current = 'r';
         let rs = line.chars().filter(|c| *c == 'r').count() as i32 ;
         let vs = line.chars().filter(|c| *c == 'v').count() as i32 - 1;
         let bs = line.chars().filter(|c| *c == 'b').count() as i32 - 1;
