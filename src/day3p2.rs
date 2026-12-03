@@ -3,12 +3,9 @@ use std::collections::HashSet;
 use std::time::{SystemTime, UNIX_EPOCH};
 
 pub fn day3p2(file_path: &str) {
-    let start = SystemTime::now().duration_since(UNIX_EPOCH).unwrap();
     let map = read_input(file_path);
     let squares = count_squares(&*map);
     println!("amount of squares in input : {:?}", squares);
-    let end = SystemTime::now().duration_since(UNIX_EPOCH).unwrap();
-    println!("ran from :{:?} until :{:?}",start,end);
 }
 pub fn count_squares(input: &str) -> i32 {
     let mut squares: HashSet<String> = HashSet::new();
