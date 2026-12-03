@@ -7,7 +7,7 @@ pub fn day3(file_path: &str) {
     let squares=count_squares(&*map);
     println!("amount of squares in input : {:?}",squares);
 }
-pub fn count_squares(input: &str)->i32{
+fn count_squares(input: &str)->i32{
     let mut lines:Vec<&str>=Vec::new();
     let mut squares:HashSet<String>=HashSet::new();
     for line in input.lines(){
