@@ -1,5 +1,4 @@
 use std::collections::HashSet;
-use std::fmt;
 
 pub fn day5() {
     let input = "[bksp] [2] [9] [0->4] [*9] [/2] [oct] [*6] [1->9]";
@@ -22,7 +21,10 @@ pub fn day5() {
         }
     }
     let mut sum =0;
-    for time in numbers{
+    let mut sorted:Vec<u32>=numbers.into_iter().collect::<Vec<_>>();
+    sorted.sort();
+    for time in sorted{
+        println!("Possible time {:?}",time);
         sum+=time;
     }
     println!("sum of all this numbers is: {:?}",sum)
